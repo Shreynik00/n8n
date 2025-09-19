@@ -1,5 +1,5 @@
 # Use the official n8n Docker image as the base
-FROM n8n.io/n8n
+FROM n8nio/n8n:latest
 
 # Set the working directory
 WORKDIR /usr/local/lib/node_modules/n8n
